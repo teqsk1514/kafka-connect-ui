@@ -1,0 +1,235 @@
+:root {
+  --color-bg-page: #fff;
+  --color-bg-sidebar: #001529;
+  --color-text-primary: rgba(0, 0, 0, 0.85);
+  --color-text-secondary: rgba(0, 0, 0, 0.45);
+  --color-border: #f0f0f0;
+  --color-primary: #1890ff;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+/* Logo styles */
+.logo {
+  height: 48px;
+  margin: 16px;
+  color: white;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Sidebar button styles */
+.add-cluster-button {
+  width: 100%;
+  border-radius: 0;
+  margin: 0 0 8px 0;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+}
+
+/* Sidebar styles */
+.ant-layout {
+  height: 100vh;
+}
+
+.ant-layout-sider {
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.ant-menu.ant-menu-dark {
+  flex: 1;
+  padding: 8px;
+}
+
+.ant-menu.ant-menu-dark .ant-menu-item {
+  margin: 4px 0 !important;
+  padding: 0 16px !important;
+  border-radius: 0 !important;
+}
+
+.ant-menu.ant-menu-dark .ant-menu-item-selected {
+  background-color: var(--color-primary) !important;
+  border-radius: 0 !important;
+}
+
+.sidebar-footer {
+  padding: 8px;
+  background: var(--color-bg-sidebar);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Main layout styles */
+.site-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.site-layout-header {
+  background: #fff !important;
+  padding: 0 24px !important;
+  height: 48px !important;
+  line-height: 48px !important;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.site-layout-header .ant-btn {
+  width: 40px;
+  height: 40px !important;
+  border-radius: 0;
+}
+
+/* Content area */
+.content-area {
+  flex: 1;
+  padding: 24px !important;
+  background: #f0f2f5 !important;
+  overflow: auto;
+}
+
+/* Status tag styles */
+.status-tag {
+  text-transform: capitalize;
+  min-width: 90px;
+  text-align: center;
+  border-radius: 2px;
+}
+
+.status-tag.running {
+  color: #52c41a;
+  background: #f6ffed;
+  border-color: #b7eb8f;
+}
+
+.status-tag.failed {
+  color: #ff4d4f;
+  background: #fff2f0;
+  border-color: #ffccc7;
+}
+
+.status-tag.paused {
+  color: #faad14;
+  background: #fff7e6;
+  border-color: #ffd591;
+}
+
+/* Table styles */
+.ant-table-wrapper {
+  overflow: auto;
+}
+
+.ant-table-content {
+  overflow-x: auto;
+}
+
+.ant-table-thead > tr > th {
+  background: #fafafa !important;
+  padding: 12px 24px !important;
+  font-weight: 500 !important;
+  color: rgba(0, 0, 0, 0.85) !important;
+  border-bottom: 1px solid #f0f0f0 !important;
+}
+
+.ant-table-tbody > tr > td {
+  padding: 12px 24px !important;
+  border-bottom: 1px solid #f0f0f0 !important;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background: #fafafa !important;
+}
+
+.content-area {
+  padding: 0 0 !important;
+  background: transparent !important;
+}
+
+/* Descriptions and table styles */
+.ant-descriptions-bordered .ant-descriptions-item-content {
+  word-break: break-all;
+  max-height: 300px;
+  overflow: auto;
+}
+
+/* Footer styles */
+.sidebar-footer {
+  padding: 8px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--color-bg-sidebar);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-footer .ant-btn {
+  width: 100%;
+  border-radius: 0;
+  height: 40px;
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.65) !important;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+}
+
+.sidebar-footer .ant-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.sidebar-footer .ant-btn .anticon {
+  margin-right: 8px;
+}
+
+/* Ensure modal content is scrollable */
+.ant-modal-body {
+  max-height: calc(100vh - 200px);
+  overflow-y: auto;
+}
+
+/* Connector details */
+.connector-details {
+  background: #fff;
+  border-radius: 2px;
+  height: 100%;
+}
+
+.connector-details-header {
+  padding: 16px 24px;
+  background: #fff;
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.connector-details-content {
+  padding: 24px;
+  overflow: auto;
+}
